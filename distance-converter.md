@@ -21,3 +21,8 @@ This app will convert from and to 6 different units of measurements.
 ![11](https://user-images.githubusercontent.com/50531317/218336020-485f3d54-53ff-4773-bacf-bdefa4e7e53d.PNG)
 ### I referenced it with the conversions given and they were correct
 ![23432](https://user-images.githubusercontent.com/50531317/218336228-ba2a5894-9016-44f0-8191-631376e83b83.PNG)
+# Valid Testing
+| Test | Data | Expected | Actual | Comments
+|---|:-:|:-:|:-:|---|
+| feet to yards | feet 561177 | 187059 | 187059 | ok |
+| feet to yards | feet 561177 | 187059 | 187059 | ok |
