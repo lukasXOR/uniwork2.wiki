@@ -25,4 +25,10 @@ This app will convert from and to 6 different units of measurements.
 | Test | Data | Expected | Actual | Comments
 |---|:-:|:-:|:-:|---|
 | feet to yards | feet 561177 | 187059 | 187059 | ok |
-| feet to yards | feet 561177 | 187059 | 187059 | ok |
+| miles to inches | miles 272028 | 17235694080 | 17235694080 | ok |
+| feet to miles | feet 847855 | 160.6 | 160.6 | ok |
+# Invalid Testing
+| Test | Data | Expected | Actual | Comments
+|---|:-:|:-:|:-:|---|
+| Unit measurement | 234miles | Error message and retry | Error message and retry| ok |
+| Unit choice | 7 | Error message and retry | Error message and retry| ok | 
