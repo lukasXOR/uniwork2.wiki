@@ -39,4 +39,4 @@ https://user-images.githubusercontent.com/50531317/218490698-7e0fd6bd-f700-4013-
 2. Create the mobile app
 3. Allow the user to change terminal text/background colour if it makes them see the screen easier
 4. Add a menu option to exit the program instead of the user manually closing the terminal
-5. Instead of outputting a conversion by getting multiple inputs from the user. List the units that are available to use and let the user enter in the full prompt for example, the user could say "50 miles to metres" and the program could finish the line with "50 miles to metres is 80467". This would save time for the user.
+5. Instead of outputting a conversion by getting multiple inputs separately from the user. List the units that are available to use and let the user enter in the full prompt for example, the user could say "50 miles to metres" and the program could finish the line with "50 miles to metres is 80467". This would save time for the user.
