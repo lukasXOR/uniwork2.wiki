@@ -17,11 +17,8 @@ This app will convert from and to 6 different units of measurements.
 ### Demo
 https://user-images.githubusercontent.com/50531317/218490698-7e0fd6bd-f700-4013-b1d9-f61346d9198f.mp4
 # Testing
-## As VS Code doesn't have a testing function like Visual Studio I made a modification to the program
-### This will pick 10 random units and a measurement and will output them together.
-![11](https://user-images.githubusercontent.com/50531317/218336020-485f3d54-53ff-4773-bacf-bdefa4e7e53d.PNG)
-### I referenced it with the conversions given and they were correct
-![23432](https://user-images.githubusercontent.com/50531317/218336228-ba2a5894-9016-44f0-8191-631376e83b83.PNG)
+## There are 36 tests including from and to conversions of all the units.
+![unittesting](https://user-images.githubusercontent.com/50531317/219499794-d320456a-3b6b-435e-8dc8-fe07e14e8c4a.PNG)
 # Valid Testing
 | Test | Data | Expected | Actual | Comments
 |---|:-:|:-:|:-:|---|
