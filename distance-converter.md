@@ -25,8 +25,18 @@ https://user-images.githubusercontent.com/50531317/218490698-7e0fd6bd-f700-4013-
 | feet to yards | feet 561177 | 187059 | 187059 | ok |
 | miles to inches | miles 272028 | 17235694080 | 17235694080 | ok |
 | feet to miles | feet 847855 | 160.6 | 160.6 | ok |
+| centimetres to inches | centimetres 432905 | 170435.039 | 170435.039 | ok |
+| yards to miles | yards 934578 | 531 | 531 | ok |
+| metres to feet | metres 3452| 11326 | 11326  | ok |
 # Invalid Testing
 | Test | Data | Expected | Actual | Comments
 |---|:-:|:-:|:-:|---|
-| Unit measurement | 234miles | Error message and retry | Error message and retry| ok |
-| Unit choice | 7 | Error message and retry | Error message and retry| ok | 
+| Unit measurement | 234miles | Format Error message and retry | Format Error message and retry | ok |
+| Unit choice | 7 | Out of range Error message and retry | Out of range Error message and retry| ok | 
+| Unit choice | aaa | Format Error message and retry |Format Error message and retry | ok | 
+# Evaluation
+1. For large conversions the program would output exponents eg. 1.555555E+21. Instead of this I could output something like (1.555555^21)
+2. Create the mobile app
+3. Allow the user to change terminal text/background colour if it makes them see the screen easier
+4. Add a menu option to exit the program instead of the user manually closing the terminal
+5. Instead of outputting a conversion by getting multiple inputs from the user. List the units that are available to use and let the user enter in the full prompt for example, the user could say "50 miles to metres" and the program could finish the line with "50 miles to metres is 80467". This would save time for the user.
