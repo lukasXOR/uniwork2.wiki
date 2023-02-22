@@ -12,6 +12,8 @@ This app will calculate BMI based on a persons height and weight.
 ![bmi 4](https://user-images.githubusercontent.com/50531317/220785835-15e4396e-0532-4401-9caa-c5e39779554b.PNG)
 # Class Diagram
 ![BMI class](https://user-images.githubusercontent.com/50531317/220180974-79129a59-e3cc-4ae1-a5c8-3819d23c2bdb.PNG)
+# Demo
+https://user-images.githubusercontent.com/50531317/220787759-9551b90e-c7ba-4ce5-9321-23ebdfe1a5ef.mp4
 # Testing
 ## Unit Testing (12 Metric)
 ![bmi test](https://user-images.githubusercontent.com/50531317/220776984-7bc46172-531b-4987-8906-1da8f244cfe5.PNG)
