@@ -10,6 +10,10 @@ This app will calculate BMI based on a persons height and weight.
 ![bmi 3](https://user-images.githubusercontent.com/50531317/220785838-52dbf9b3-996b-405d-884e-93f3d5a62dc4.PNG)
 ## Output BMI, Weight Class, BMI Value Inaccuracy Warning and the WHO Weight Table
 ![bmi 4](https://user-images.githubusercontent.com/50531317/220785835-15e4396e-0532-4401-9caa-c5e39779554b.PNG)
+## Format error (letters / symbols)
+![bmi err 1](https://user-images.githubusercontent.com/50531317/220788268-ee641925-dfd8-4da2-929d-6bf67c61c2ed.PNG)
+## Menu option out of range (letters / symbols)
+![bmi err 2](https://user-images.githubusercontent.com/50531317/220788270-12693ca5-ba7f-4319-964e-8f096ab32a94.PNG)
 # Class Diagram
 ![BMI class](https://user-images.githubusercontent.com/50531317/220180974-79129a59-e3cc-4ae1-a5c8-3819d23c2bdb.PNG)
 # Demo
@@ -34,4 +38,7 @@ https://user-images.githubusercontent.com/50531317/220787759-9551b90e-c7ba-4ce5-
 | ObeseIII Max | weight 215 | height 5 | 42 | 42 | ok |
 # BMI Chart Used for referencing categories
 ![BMI_Chart](https://user-images.githubusercontent.com/50531317/220779443-61308671-76ed-4861-9cd4-49372613b372.jpg)
-
+# Evaluation
+1. Allow the user to go back to a previous option if they entered a wrong unit instead of having to restart the program. For example, if the user wants to use the imperial format but picks metric and doesn't realise this until they are entering the units, they can have the option to go back and switch.
+2. Let the user input what ever unit they want and let the program determine the unit system and calculate it accordingly.
+3. Display messages on what the user should do if they have an abnormal category, For example, if they are classed as Obese, then tell them to lose by an amount that would class them as Normal.
