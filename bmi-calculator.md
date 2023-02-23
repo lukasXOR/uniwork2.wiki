@@ -50,3 +50,5 @@ https://user-images.githubusercontent.com/50531317/220787759-9551b90e-c7ba-4ce5-
 1. Allow the user to go back to a previous option if they entered a wrong unit instead of having to restart the program. For example, if the user wants to use the imperial format but picks metric and doesn't realise this until they are entering the units, they can have the option to go back and switch.
 2. Let the user input what ever unit they want and let the program determine the unit system and calculate it accordingly.
 3. Display messages on what the user should do if they have an abnormal category, For example, if they are classed as Obese, then tell them to lose weight by an amount that would class them as Normal.
+4. Make adjustments to the calculations to account for BAME groups.
+5. Calculate and display recommended calorie intakes for the user.
