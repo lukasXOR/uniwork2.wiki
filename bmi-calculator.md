@@ -20,7 +20,7 @@ This app will calculate BMI based on a persons height and weight.
 https://user-images.githubusercontent.com/50531317/220787759-9551b90e-c7ba-4ce5-9321-23ebdfe1a5ef.mp4
 # Testing
 ## Unit Testing (12 Metric)
-![bmi test](https://user-images.githubusercontent.com/50531317/220776984-7bc46172-531b-4987-8906-1da8f244cfe5.PNG)
+![apptest2](https://user-images.githubusercontent.com/50531317/220852740-33ed9ce6-d6ef-4229-a02d-caea57ba0b96.PNG)
 ## Black box Testing (12 Imperial)
 | Test | Data | Data | Expected | Actual | Comments
 |---|:-:|:-:|:-:|:-:|---|
