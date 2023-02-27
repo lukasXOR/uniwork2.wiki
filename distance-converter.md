@@ -42,6 +42,8 @@ https://user-images.githubusercontent.com/50531317/218490698-7e0fd6bd-f700-4013-
 ![web2](https://user-images.githubusercontent.com/50531317/220848585-9e308781-f642-423c-88b0-299eb122dc61.PNG)
 ## Output conversion
 ![web3](https://user-images.githubusercontent.com/50531317/220848696-80c2aada-26fc-40a1-8708-0d3631e5bb11.PNG)
+### Demo
+https://user-images.githubusercontent.com/50531317/221612895-789aecb9-a59d-4324-aafc-0991b388010e.mp4
 # Evaluation
 1. For large conversions the program would output exponents eg. 1.555555E+21. Instead of this I could output something like (1.555555^21)
 2. Create the mobile app
