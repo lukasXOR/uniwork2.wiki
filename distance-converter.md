@@ -15,8 +15,7 @@ This app will convert from and to 6 different units of measurements.
 ### Menu option out of range
 ![6](https://user-images.githubusercontent.com/50531317/218334885-7744047f-cdae-414c-9548-f1fa14c3c49c.PNG)
 ### Demo
-https://user-images.githubusercontent.com/50531317/218490698-7e0fd6bd-f700-4013-b1d9-f61346d9198f.mp4
-
+https://user-images.githubusercontent.com/50531317/222958812-d091c989-8202-4878-bc84-a1f1318cbc97.mp4
 # Class Diagram
 ![distance converter dia](https://user-images.githubusercontent.com/50531317/220180859-2a0ad823-e4ef-4ad9-bd08-77782bcc2434.PNG)
 # Testing
@@ -44,7 +43,7 @@ https://user-images.githubusercontent.com/50531317/218490698-7e0fd6bd-f700-4013-
 ## Output conversion
 ![web3](https://user-images.githubusercontent.com/50531317/220848696-80c2aada-26fc-40a1-8708-0d3631e5bb11.PNG)
 ### Demo
-https://user-images.githubusercontent.com/50531317/222958812-d091c989-8202-4878-bc84-a1f1318cbc97.mp4
+https://user-images.githubusercontent.com/50531317/222959026-7931504f-c443-4dd1-941f-673f08950eae.mp4
 # Evaluation
 1. For large conversions the program would output exponents eg. 1.555555E+21. Instead of this I could output something like (1.555555^21)
 2. Create the mobile app
