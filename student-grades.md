@@ -18,9 +18,6 @@ This application will store a list of students and its marks. It can then conver
 ![6](https://user-images.githubusercontent.com/50531317/225767899-db4c7d0b-10be-4782-abb5-035639f55c0e.PNG)
 # Demo
 https://user-images.githubusercontent.com/50531317/225768766-587da097-1fc9-424f-a9f5-135de0a0beb8.mp4
-
-https://user-images.githubusercontent.com/50531317/225768770-52b8e90c-686f-42e4-8f71-ef2dc1ab9888.mp4
-
 # Testing (web)
 ## Main menu
 ![7](https://user-images.githubusercontent.com/50531317/225768738-aacb2ef7-75ab-42a9-abec-a5fb66fbec6e.PNG)
